@@ -43,7 +43,7 @@ const MAX_RSVP_GUESTS = 10;
 
 const backgroundMusic = "/ssstik.io_1787238853044.mp3";
 const googleScriptUrl =
-  "https://script.google.com/macros/s/AKfycbyFKvYH0cioVJ33qlPhQ6F0S4MA5eDrXaKoq1cIs1Dym7Wrqkwt4SYAs16uqV7vHlcLgw/exec";
+  "https://script.google.com/macros/s/AKfycbx9CaUAGIOnlVJ7-G2SyRjes25nhnun3_KU4ONZWPkwQu0QVOlPwubTTzmatIwprvXi8w/exec";
 
 const preImagePath = (fileName: string) => `/pre/${encodeURIComponent(fileName)}`;
 
@@ -292,8 +292,10 @@ export default function WeddingInvitation() {
       body: new URLSearchParams(payload),
     });
 
-    if (!response.ok) {
-      throw new Error("b,a,Su id¾:l fkdùh");
+    // Apps Script answers 200 even when saving fails, so check the body too.
+    const result = await response.json();
+    if (!response.ok || !result.ok) {
+      throw new Error("RSVP was not saved");
     }
   };
 
