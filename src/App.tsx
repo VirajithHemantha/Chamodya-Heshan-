@@ -11,9 +11,9 @@ const INVITATION = {
     groomFull: "ඩබ්ලිව්.එම්. හේෂාන් සිරිවර්ධන",
   },
   family: {
-    brideFather: "කේ.ඒ. චන්ද්‍රලාල් රංජන් මහතාගේ",
+    brideFather: "කේ.ඒ.සී. රංජන් මහතා සහ මහත්මියගේ",
     brideMother: "ආදරණීය දියණිය",
-    groomFather: "ඩබ්ලිව්.එම්.ජී. විජේතුංග මහතාගේ",
+    groomFather: "සිරිවර්ධන මහතා සහ මහත්මියගේ",
     groomMother: "ආදරණීය පුත්",
   },
   date: {
